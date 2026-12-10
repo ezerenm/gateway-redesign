@@ -1,16 +1,15 @@
-# React + Vite
+# We Hate The Student Center App - SFSU Gateway Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# CSC 642 Phase 5 of HCI Project
 
-Currently, two official plugins are available:
+## How to set up
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Install node.js
 
-## React Compiler
+2. git clone https://github.com/ezerenm/gateway-redesign.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. cd gateway-redesign
 
-## Expanding the ESLint configuration
+4. run npm install and npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. open on http://localhost:5173
