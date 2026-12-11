@@ -1,23 +1,6 @@
 import './App.css'
-
-const studentAppTileNames = [
-
-  'MyDPRC',
-  'Canvas',
-  'Email',
-  'Class Schedule Search',
-  'Student Jobs',
-  'Navigator',
-  'Scholarships',
-  'Student Housing Portal',
-  'Gatorpass',
-  'Official Transcripts',
-  'Help',
-  'Surveys',
-  'More',
-
-]
-// all of the 13 tiles in the Student Apps row in the same order as our Figma
+import { studentAppTileNames } from './data.js'
+// pulls the tile list in from data.js
 
 function App() {
 
