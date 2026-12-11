@@ -2,13 +2,15 @@
   --sfsuGold: #FFD700;
   --sfsuPurple: #463077;
   --sfsuDarkPurple: #2A1550;
-  --widgetGradientStart: #3B0A6B;
-  --widgetGradientEnd: #8A35D6;
+  --widgetGradientStart: #2A0F55;
+  --widgetGradientEnd: #6E2BAE;
   --lavender: #D9C8F5;
+  --headerGradientStart: #3B0A6B;
+  --headerGradientEnd: #7B2FBE;
 }
 
 body {
   margin: 0;
   font-family: 'Source Sans 3', sans-serif;
-  background-color: #F4F1FA;
+  background-color: #000000;
 }
