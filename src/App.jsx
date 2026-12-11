@@ -1,6 +1,7 @@
 import './App.css'
 import { studentAppTileNames } from './data.js'
 // pulls the tile list in from data.js
+import MyCourses from './MyCourses.jsx'
 
 function App() {
 
@@ -61,9 +62,9 @@ function App() {
             <section className="widgetBox advisingBox">
               <h2 className="widgetTitle">Advising & Resources</h2>
             </section>
-            <section className="widgetBox myCoursesBox">
-              <h2 className="widgetTitle myCoursesTitle">My Courses</h2>
-            </section>
+
+            <MyCourses />
+
           </div>
 
         </main>
