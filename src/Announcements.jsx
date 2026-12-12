@@ -1,8 +1,8 @@
 import { announcementList } from './data.js'
 import './Announcements.css'
 
-function Announcements({ onArchiveClick }) {
-  // onArchiveClick is the function App.jsx hands us
+function Announcements({ onWidgetClick, onArchiveLinkClick }) {
+  // both functions come from App.jsx
 
   const previewAnnouncementElements = []
 
@@ -20,7 +20,7 @@ function Announcements({ onArchiveClick }) {
 
   return (
 
-    <section className="widgetBox announcementsBox">
+    <section className="widgetBox announcementsBox" onClick={onWidgetClick}>
 
       <h2 className="widgetTitle">Announcements</h2>
 
@@ -28,10 +28,15 @@ function Announcements({ onArchiveClick }) {
         {previewAnnouncementElements}
       </div>
 
-      <button className="archiveLinkButton" onClick={onArchiveClick}>
+      <button
+        className="archiveLinkButton"
+        onClick={(archiveClickEvent) => {
+          archiveClickEvent.stopPropagation()
+          onArchiveLinkClick()
+        }}
+      >
         Announcement Archive ›
       </button>
-
     </section>
 
   )

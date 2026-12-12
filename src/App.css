@@ -203,3 +203,52 @@
   flex: 2;
 
 }
+
+.breadcrumbRow {
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: 700;
+
+}
+
+.breadcrumbHomeButton,
+.breadcrumbLinkButton {
+
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+
+}
+
+.breadcrumbHomeButton {
+
+  color: white;
+
+}
+
+.breadcrumbLinkButton,
+.breadcrumbCurrentText {
+
+  color: var(--sfsuGold);
+
+}
+
+.breadcrumbHomeButton:hover,
+.breadcrumbLinkButton:hover {
+
+  text-decoration: underline;
+
+}
+
+.breadcrumbSlash {
+
+  color: white;
+
+}
