@@ -69,9 +69,12 @@ function App() {
 
           {/* Row 1: Student Center, Announcements, What's happening */}
           <div className="topWidgetRow">
-            <section className="widgetBox studentCenterBox">
+            <a
+              className="widgetBox studentCenterBox"
+              href="https://cmsweb.sfsu.edu/psp/CSFPRDS/EMPLOYEE/SA/c/SA_LEARNER_SERVICES.SSS_STUDENT_CENTER.GBL?gsmobile=0"
+            >
               <h2 className="studentCenterLabel">Student Center</h2>
-            </section>
+            </a>
                 <Announcements onArchiveClick={openArchivePage} />
             <section className="widgetBox happeningAtSfStateBox">
               <h2 className="widgetTitle">What's happening at SF State</h2>
