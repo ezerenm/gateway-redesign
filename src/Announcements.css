@@ -1,0 +1,46 @@
+.announcementsBox {
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.announcementPreviewList {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  /* spreads the 2 announcements out evenly */
+
+}
+
+.announcementPreviewText {
+
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.archiveLinkButton {
+
+  align-self: flex-start;
+  /* stops the button from stretching the full width */
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--sfsuGold);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.archiveLinkButton:hover {
+
+  text-decoration: underline;
+
+}

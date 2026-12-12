@@ -1,9 +1,24 @@
+import { useState } from 'react'
 import './App.css'
 import { studentAppTileNames } from './data.js'
 // pulls the tile list in from data.js
 import MyCourses from './MyCourses.jsx'
+import Announcements from './Announcements.jsx'
+import AnnouncementArchivePage from './AnnouncementsArchivePage.jsx'
 
 function App() {
+
+  const [currentPageName, setCurrentPageName] = useState('landing')
+  // 'landing' shows the home page, 'archive' shows the announcement archive
+
+  function openArchivePage() {
+    setCurrentPageName('archive')
+  }
+
+ function goBackToLandingPage() {
+    setCurrentPageName('landing')
+  }
+  
 
   const studentAppTileButtons = []
   // Build one tile button for each app name using a plain for loop
@@ -20,18 +35,31 @@ function App() {
     )
   }
 
+  const topHeaderElement = (
+    <header className="topHeaderBar">
+      <div className="headerTitleGroup">
+        <p className="universityNameText">San Francisco State University</p>
+        <h1 className="gatewayTitleText">Gateway</h1>
+      </div>
+      <div className="profileCircleButton"></div>
+    </header>
+  )
+  // the header looks the same on every page
+
+  if (currentPageName === 'archive') {
+    return (
+      <div className="pageWrapper">
+        {topHeaderElement}
+        <AnnouncementArchivePage onBackClick={goBackToLandingPage} />
+      </div>
+    )
+  }
+  // if we're on the archive, show it and stop here
+
   return (
     <div className="pageWrapper">
 
-      {/* HEADER: university name, Gateway title, profile circle */}
-      <header className="topHeaderBar">
-        <div className="headerTitleGroup">
-          <p className="universityNameText">San Francisco State University</p>
-          <h1 className="gatewayTitleText">Gateway</h1>
-        </div>
-        {/* Placeholder circle for the profile button (icon comes later) */}
-        <div className="profileCircleButton"></div>
-      </header>
+      {topHeaderElement}
 
       {/* EVERYTHING UNDER THE HEADER: left column + right sidebar */}
       <div className="pageBodyLayout">
@@ -44,9 +72,7 @@ function App() {
             <section className="widgetBox studentCenterBox">
               <h2 className="studentCenterLabel">Student Center</h2>
             </section>
-            <section className="widgetBox announcementsBox">
-              <h2 className="widgetTitle">Announcements</h2>
-            </section>
+                <Announcements onArchiveClick={openArchivePage} />
             <section className="widgetBox happeningAtSfStateBox">
               <h2 className="widgetTitle">What's happening at SF State</h2>
             </section>
