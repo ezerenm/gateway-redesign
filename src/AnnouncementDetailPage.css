@@ -1,0 +1,83 @@
+.detailPageArea {
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 40px 24px;
+  box-sizing: border-box;
+
+}
+
+.detailCard {
+
+  width: 78%;
+  min-height: 60%;
+  margin: 50px auto 0;
+  display: flex;
+  gap: 80px;
+  background-color: #1E1E1E;
+  border-radius: 16px;
+  padding: 60px 80px;
+  box-sizing: border-box;
+
+}
+
+.detailDateColumn {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.detailDatePart {
+
+  color: var(--sfsuGold);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.detailContentColumn {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.detailTitle {
+
+  color: var(--sfsuGold);
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 30px 0;
+
+}
+
+.detailBody {
+
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.tutorialLinkLine {
+
+  margin: auto 0 0 0;
+  color: var(--sfsuGold);
+  font-size: 18px;
+  font-weight: 700;
+
+}
+
+.tutorialLink {
+
+  color: white;
+
+}

@@ -1,0 +1,225 @@
+.announcementsPageArea {
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 40px 24px;
+  box-sizing: border-box;
+
+}
+
+.announcementControlsRow {
+
+  display: flex;
+  gap: 20px;
+
+}
+
+.searchBarBox {
+
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: #1E1E1E;
+  padding: 12px 16px;
+
+}
+
+.searchIconImage {
+
+  width: 26px;
+  height: 26px;
+
+}
+
+.announcementSearchInput {
+
+  flex: 1;
+  background-color: #4A4A4A;
+  border: 2px solid #9A9A9A;
+  border-radius: 999px;
+  /* a huge radius makes a pill shape */
+  padding: 8px 16px;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+
+}
+
+.announcementSearchInput::placeholder {
+
+  color: #CFCFCF;
+
+}
+
+.archiveToggleButton {
+
+  width: 15%;
+  background: linear-gradient(180deg, var(--widgetGradientStart), var(--widgetGradientEnd));
+  border: none;
+  border-radius: 10px;
+  color: var(--sfsuGold);
+  font-family: inherit;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.filterRow {
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+}
+
+.categoryChipButton {
+
+  background-color: #1E1E1E;
+  color: var(--sfsuGold);
+  border: none;
+  border-radius: 10px;
+  padding: 8px 22px;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.categoryChipButton:hover {
+
+  background-color: #2E2E2E;
+
+}
+
+.selectedCategoryChip,
+.selectedCategoryChip:hover {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+
+}
+
+.dateRangeLabel {
+
+  margin-left: auto;
+  /* pushes the label and Date Range button to the right side */
+  color: var(--sfsuGold);
+  font-size: 20px;
+  font-weight: 700;
+
+}
+
+.dateRangeButton {
+
+  width: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #1E1E1E;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 0;
+  color: var(--sfsuGold);
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.calendarIconImage {
+
+  width: 26px;
+  height: 26px;
+
+}
+
+.announcementCardList {
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+  /* scrolls when there are more cards than fit */
+
+}
+
+.announcementCard {
+
+  display: flex;
+  gap: 16px;
+  background: linear-gradient(180deg, var(--widgetGradientStart), var(--widgetGradientEnd));
+  border-radius: 12px;
+  padding: 14px 28px;
+  cursor: pointer;
+
+}
+
+.announcementCard:hover {
+
+  filter: brightness(1.15);
+  /* card lights up a little on hover so you know its clickable */
+
+}
+
+.announcementCardIcon {
+
+  width: 28px;
+  height: 28px;
+  margin-top: 4px;
+
+}
+
+.announcementTagRow {
+
+  display: flex;
+  gap: 8px;
+  margin-bottom: 4px;
+
+}
+
+.announcementTag {
+
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--sfsuGold);
+  font-size: 16px;
+  font-weight: 700;
+  padding: 2px 18px;
+  border-radius: 6px;
+
+}
+
+.announcementCardTitle {
+
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.announcementCardBody {
+
+  color: white;
+  font-size: 16px;
+  margin: 2px 0 0 0;
+
+}
+
+.noAnnouncementsMessage {
+
+  color: var(--lavender);
+  font-size: 18px;
+  margin: 20px 0;
+
+}

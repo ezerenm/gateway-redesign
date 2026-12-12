@@ -4,19 +4,32 @@ import { studentAppTileNames } from './data.js'
 // pulls the tile list in from data.js
 import MyCourses from './MyCourses.jsx'
 import Announcements from './Announcements.jsx'
-import AnnouncementArchivePage from './AnnouncementsArchivePage.jsx'
+import AnnouncementsPage from './AnnouncementsPage.jsx'
+import AnnouncementDetailPage from './AnnouncementDetailPage.jsx'
 
 function App() {
 
   const [currentPageName, setCurrentPageName] = useState('landing')
-  // 'landing' shows the home page, 'archive' shows the announcement archive
+  // 'landing', 'announcements', 'archive', or 'announcementDetail'
 
-  function openArchivePage() {
+  const [selectedAnnouncementId, setSelectedAnnouncementId] = useState(null)
+  // which announcement was clicked, so the detail page knows what to show
+
+  function goToLandingPage() {
+    setCurrentPageName('landing')
+  }
+
+  function goToCurrentAnnouncements() {
+    setCurrentPageName('announcements')
+  }
+
+  function goToArchivedAnnouncements() {
     setCurrentPageName('archive')
   }
 
- function goBackToLandingPage() {
-    setCurrentPageName('landing')
+  function openAnnouncementDetail(clickedAnnouncementId) {
+    setSelectedAnnouncementId(clickedAnnouncementId)
+    setCurrentPageName('announcementDetail')
   }
   
 
@@ -46,15 +59,44 @@ function App() {
   )
   // the header looks the same on every page
 
-  if (currentPageName === 'archive') {
+  if (currentPageName === 'announcements' || currentPageName === 'archive') {
+
+    let isOnArchivePage = false
+    let archiveToggleFunction = goToArchivedAnnouncements
+
+    if (currentPageName === 'archive') {
+      isOnArchivePage = true
+      archiveToggleFunction = goToCurrentAnnouncements
+    }
+    // the top right button says Archive on Current, and Current on Archive
+
     return (
       <div className="pageWrapper">
         {topHeaderElement}
-        <AnnouncementArchivePage onBackClick={goBackToLandingPage} />
+        <AnnouncementsPage
+          isArchiveView={isOnArchivePage}
+          onHomeClick={goToLandingPage}
+          onAnnouncementsCrumbClick={goToCurrentAnnouncements}
+          onArchiveToggleClick={archiveToggleFunction}
+          onAnnouncementClick={openAnnouncementDetail}
+        />
       </div>
     )
   }
-  // if we're on the archive, show it and stop here
+
+  if (currentPageName === 'announcementDetail') {
+    return (
+      <div className="pageWrapper">
+        {topHeaderElement}
+        <AnnouncementDetailPage
+          selectedAnnouncementId={selectedAnnouncementId}
+          onHomeClick={goToLandingPage}
+          onAnnouncementsCrumbClick={goToCurrentAnnouncements}
+        />
+      </div>
+    )
+  }
+  // if neither matched we justkeep going and show the landing page below
 
   return (
     <div className="pageWrapper">
@@ -72,7 +114,7 @@ function App() {
             <section className="widgetBox studentCenterBox">
               <h2 className="studentCenterLabel">Student Center</h2>
             </section>
-                <Announcements onArchiveClick={openArchivePage} />
+              <Announcements onWidgetClick={goToCurrentAnnouncements} onArchiveLinkClick={goToArchivedAnnouncements} />
             <section className="widgetBox happeningAtSfStateBox">
               <h2 className="widgetTitle">What's happening at SF State</h2>
             </section>

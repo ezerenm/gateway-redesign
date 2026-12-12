@@ -25,8 +25,11 @@ export const announcementList = [
     announcementId: 1,
     announcementTitle: 'Gators Go Green! Sign up for the gardening club!',
     announcementBody: 'Help plant and care for the campus garden every Wednesday at noon.',
-    postedDate: '2026-11-20',
+    announcementCategory: 'Campus Life',
+    postedDate: '2026-12-01',
     isPinned: false,
+    isArchived: false,
+    showsTutorialLink: false,
 
   },
 
@@ -35,43 +38,120 @@ export const announcementList = [
     announcementId: 2,
     announcementTitle: 'SFSU Wrestling Tryouts are now open!',
     announcementBody: 'Tryouts are in the Gym, Room 101. Bring water and athletic shoes.',
-    postedDate: '2026-11-18',
+    announcementCategory: 'Campus Life',
+    postedDate: '2026-11-30',
     isPinned: false,
+    isArchived: false,
+    showsTutorialLink: false,
 
   },
 
   {
 
     announcementId: 3,
-    announcementTitle: 'Spring 2027 enrollment dates are posted',
-    announcementBody: 'Check your Student Center for your enrollment appointment time.',
-    postedDate: '2026-11-10',
-    isPinned: false,
+    announcementTitle: 'Enrollment for Spring 2027 is now open!',
+    announcementBody: 'Enrollment for Spring 2027 is now available. Apply Now.',
+    announcementCategory: 'Registrar',
+    postedDate: '2026-11-09',
+    isPinned: true,
+    isArchived: false,
+    showsTutorialLink: true,
 
   },
 
   {
 
     announcementId: 4,
-    announcementTitle: 'Library extends hours for finals week',
-    announcementBody: 'J. Paul Leonard Library is open until 2 am from Dec 7 to Dec 18.',
-    postedDate: '2026-12-01',
+    announcementTitle: 'Financial Aid for 2026-2027 is now open!',
+    announcementBody: 'FAFSA has now been opened for the 2026-2027 school year. Apply Now.',
+    announcementCategory: 'Financial Aid',
+    postedDate: '2026-11-20',
     isPinned: false,
+    isArchived: false,
+    showsTutorialLink: false,
 
   },
 
   {
 
     announcementId: 5,
-    announcementTitle: 'Reset your SFSU password before Jan 5',
-    announcementBody: 'Old passwords will stop working for Wi-Fi and email after Jan 5.',
-    postedDate: '2026-10-28',
+    announcementTitle: 'Expect internet connection issues ahead of the storm.',
+    announcementBody: 'Storming winds and heavy downpour is expected in the upcoming week. IT warns ahead for connection issues.',
+    announcementCategory: 'IT',
+    postedDate: '2026-11-25',
     isPinned: false,
+    isArchived: false,
+    showsTutorialLink: false,
+
+  },
+
+  {
+
+    announcementId: 6,
+    announcementTitle: 'Psychology Graduates Bonfire @ Ocean Beach',
+    announcementBody: 'The Psychology department is hosting a graduate bonfire at Ocean Beach!',
+    announcementCategory: 'Campus Life',
+    postedDate: '2026-11-28',
+    isPinned: false,
+    isArchived: false,
+    showsTutorialLink: false,
+
+  },
+
+  {
+
+    announcementId: 7,
+    announcementTitle: 'Enrollment for Spring 2021 is now open!',
+    announcementBody: 'Enroll for Spring 2021 classes. Enroll here.',
+    announcementCategory: 'Registrar',
+    postedDate: '2020-11-09',
+    isPinned: false,
+    isArchived: true,
+    showsTutorialLink: true,
+
+  },
+
+  {
+
+    announcementId: 8,
+    announcementTitle: 'Financial Aid for 2020-2021 is now open!',
+    announcementBody: 'FAFSA has now been opened for the 2020-2021 school year. Apply Now.',
+    announcementCategory: 'Financial Aid',
+    postedDate: '2020-11-16',
+    isPinned: false,
+    isArchived: true,
+    showsTutorialLink: false,
+
+  },
+
+  {
+
+    announcementId: 9,
+    announcementTitle: 'SFSU is upgrading to fiber optic cables!',
+    announcementBody: 'SFSU is receiving a major upgrade to our connection.',
+    announcementCategory: 'IT',
+    postedDate: '2020-11-20',
+    isPinned: false,
+    isArchived: true,
+    showsTutorialLink: false,
+
+  },
+
+  {
+
+    announcementId: 10,
+    announcementTitle: 'Allie will be taking pictures at Malcolm X Plaza on 12/5',
+    announcementBody: 'Get your perfect picture with our very own Allie at Malcolm X Plaza!',
+    announcementCategory: 'Campus Life',
+    postedDate: '2020-12-01',
+    isPinned: false,
+    isArchived: true,
+    showsTutorialLink: false,
 
   },
 
 ]
-// dates are written year-month-day so we can sort and filter them later
+// isArchived decides if it shows on the Current page or the Archive page
 
 
 export const campusEventList = [
@@ -158,7 +238,7 @@ export const toDoItemList = [
     toDoTitle: 'Pay Tuition - Nov 21',
     toDoDetails: 'Your Tuition is due on 11/21/2026 11:59 pm',
     isCompleted: false,
-    
+
   },
 
 ]
