@@ -1,0 +1,101 @@
+.archivePageArea {
+
+  flex: 1;
+  /* fills the window under the header */
+  display: flex;
+  padding: 28px 40px;
+  box-sizing: border-box;
+  min-height: 0;
+
+}
+
+.archivePanel {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 28px;
+  min-height: 0;
+
+}
+
+.archiveHeaderRow {
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+}
+
+.backToHomeButton {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.archivePageTitle {
+
+  font-size: 28px;
+
+}
+
+.archiveListArea {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  /* scrolls when there are more announcements than fit */
+
+}
+
+.archiveCard {
+
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 12px 18px;
+
+}
+
+.archiveCardTopRow {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.archiveCardTitle {
+
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.archiveCardDate {
+
+  color: var(--lavender);
+  font-size: 14px;
+  margin: 0;
+
+}
+
+.archiveCardBody {
+
+  color: white;
+  font-size: 15px;
+  margin: 6px 0 0 0;
+
+}
