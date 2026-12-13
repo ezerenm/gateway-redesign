@@ -1,0 +1,117 @@
+.moreAppsBackdrop {
+
+  position: fixed;
+  /* pinned to the browser window so it covers the whole page */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  /* making sure you can still see the website in the background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+
+}
+
+.moreAppsPanel {
+
+  width: 80%;
+  max-height: 80%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: linear-gradient(180deg, var(--widgetGradientStart), var(--widgetGradientEnd));
+  border: 2px solid var(--sfsuGold);
+  border-radius: 16px;
+  padding: 24px 32px;
+  box-sizing: border-box;
+
+}
+
+.moreAppsHeaderRow {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.moreAppsTitleGroup {
+
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+
+}
+
+.moreAppsTitle {
+
+  color: var(--sfsuGold);
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.moreAppsReturnButton {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 22px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.moreAppsGrid {
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 14px;
+
+}
+
+.overlayAppTile {
+
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  text-decoration: none;
+  text-align: center;
+
+}
+
+.overlayAppTile:hover {
+
+  background-color: rgba(255, 255, 255, 0.18);
+
+}
+
+.overlayAppTileIcon {
+
+  width: 40px;
+  height: 40px;
+
+}
+
+.overlayAppTileLabel {
+
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.1;
+
+}

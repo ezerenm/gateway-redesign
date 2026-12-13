@@ -6,6 +6,7 @@ import MyCourses from './MyCourses.jsx'
 import Announcements from './Announcements.jsx'
 import AnnouncementsPage from './AnnouncementsPage.jsx'
 import AnnouncementDetailPage from './AnnouncementDetailPage.jsx'
+import MoreAppsOverlay from './MoreAppsOverlay.jsx'
 
 function App() {
 
@@ -28,10 +29,22 @@ function App() {
   }
 
   function openAnnouncementDetail(clickedAnnouncementId) {
+
     setSelectedAnnouncementId(clickedAnnouncementId)
     setCurrentPageName('announcementDetail')
+
   }
-  
+
+  const [isMoreMenuOpen, setIsMoreMenuOpen] = useState(false)
+  // whether the More apps overlay is showing
+
+  function openMoreAppsMenu() {
+    setIsMoreMenuOpen(true)
+  }
+
+  function closeMoreAppsMenu() {
+    setIsMoreMenuOpen(false)
+  }
 
   const studentAppTileButtons = []
   // Build one tile for each app using a plain for loop
@@ -43,10 +56,12 @@ function App() {
     if (currentAppTile.appName === 'More') {
 
       studentAppTileButtons.push(
-        <button className="studentAppTile" key="More">
+
+          <button className="studentAppTile" key="More" onClick={openMoreAppsMenu}>
           <span className="moreTileDots">[...]</span>
           <span className="studentAppTileLabel">More</span>
         </button>
+
       )
       // More is a button because itll open the app menu instead of a website
 
@@ -68,6 +83,13 @@ function App() {
 
     }
   }
+
+  let moreAppsOverlayElement = null
+
+  if (isMoreMenuOpen) {
+    moreAppsOverlayElement = <MoreAppsOverlay onCloseClick={closeMoreAppsMenu} />
+  }
+  // null means nothing shows, so the overlay only appears after clicking More
 
   const topHeaderElement = (
     <header className="topHeaderBar">
@@ -169,6 +191,9 @@ function App() {
         </aside>
 
       </div>
+
+      {moreAppsOverlayElement}
+      
     </div>
   )
 }
