@@ -223,3 +223,76 @@
   margin: 20px 0;
 
 }
+
+/* date range */
+.activeDateRangeButton {
+
+  outline: 2px solid var(--sfsuGold);
+  /* gold ring shows the date filter is on */
+
+}
+
+.dateRangePanel {
+
+  display: flex;
+  justify-content: flex-end;
+  /* lines up under the Date Range button on the right */
+  align-items: center;
+  gap: 16px;
+
+}
+
+.dateRangeFieldLabel {
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--sfsuGold);
+  font-size: 18px;
+  font-weight: 700;
+
+}
+
+.dateRangeInput {
+
+  background-color: #1E1E1E;
+  color: white;
+  border: 2px solid #9A9A9A;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 15px;
+  color-scheme: dark;
+  /* makes the little calendar icon show up on a dark background */
+
+}
+
+.clearDateRangeButton {
+
+  background: none;
+  border: 2px solid var(--sfsuGold);
+  border-radius: 8px;
+  padding: 5px 16px;
+  color: var(--sfsuGold);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.clearDateRangeButton:hover {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+
+}
+
+.dateRangeWarning {
+
+  color: #FF8A80;
+  /* soft red so it reads as a warning */
+  font-size: 15px;
+  font-weight: 700;
+
+}
