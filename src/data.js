@@ -1,21 +1,41 @@
-export const studentAppTileNames = [
+export const studentAppTileList = [
 
-  'MyDPRC',
-  'Canvas',
-  'Email',
-  'Class Schedule Search',
-  'Student Jobs',
-  'Navigator',
-  'Scholarships',
-  'Student Housing Portal',
-  'Gatorpass',
-  'Official Transcripts',
-  'Help',
-  'Surveys',
-  'More',
+  { appName: 'MyDPRC', appUrl: 'https://shasta.accessiblelearning.com/SFSU/#SystemMessage', iconPath: '/appIcons/mydprc.svg' },
+  { appName: 'Canvas', appUrl: 'https://sfsu.instructure.com/?login_success=1', iconPath: '/appIcons/canvas.svg' },
+  { appName: 'Email', appUrl: 'https://outlook.cloud.microsoft/mail/', iconPath: '/appIcons/email.svg' },
+  { appName: 'Class Schedule Search', appUrl: 'https://webapps.sfsu.edu/public/classservices/classsearch', iconPath: '/appIcons/class-schedule-search.svg' },
+  { appName: 'Student Jobs', appUrl: 'https://sfsu.joinhandshake.com/login', iconPath: '/appIcons/student-jobs.svg' },
+  { appName: 'Navigator', appUrl: 'https://www.sfsu.edu/departments/undergraduate-education-and-academic-planning/academic-support-and-planning/navigator', iconPath: '/appIcons/navigator.svg' },
+  { appName: 'Scholarships', appUrl: 'https://sfsu.academicworks.com/', iconPath: '/appIcons/scholarships.svg' },
+  { appName: 'Student Housing Portal', appUrl: 'https://sfsu.starrezhousing.com/StarRezPortalX/5A3A78C3/1/1/Home-Home?UrlToken=AB5F19D8', iconPath: '/appIcons/student-housing-portal.svg' },
+  { appName: 'Gatorpass', appUrl: 'https://eacct-gatordollars-sp.transactcampus.com/eAccounts/AccountSummary.aspx?menu=0', iconPath: '/appIcons/gatorpass.svg' },
+  { appName: 'Official Transcripts', appUrl: 'https://maintenance.parchment.com/', iconPath: '/appIcons/official-transcripts.svg' },
+  { appName: 'Help', appUrl: '#', iconPath: '/appIcons/help.svg' },
+  { appName: 'Surveys', appUrl: 'https://co1.qualtrics.com/login/sso/user/provision?state=_0ee4a9c7073e5034fc419178fdc96276', iconPath: '/appIcons/surveys.svg' },
+  { appName: 'More', appUrl: '', iconPath: '' },
 
 ]
-// moved here from App.jsx so all fake data lives in one file
+// the 13 tiles in the Student Apps row, in the same order as our Figma
+
+
+export const moreAppTileList = [
+
+  { appName: 'Veteran Services Upload', appUrl: 'https://gateway.sfsu.edu/s/documentupload/veterans', iconPath: '/appIcons/veteran-services-upload.svg' },
+  { appName: 'OneSearch Research', appUrl: 'https://csu-sfsu.primo.exlibrisgroup.com/discovery/search?vid=01CALS_SFR:01CALS_SFR&sortby=rank&lang=en', iconPath: '/appIcons/onesearch-research.svg' },
+  { appName: 'You@SFState', appUrl: 'https://sso.youatcollege.com/idp-sfsu.php', iconPath: '/appIcons/you-at-sf-state.svg' },
+  { appName: 'FinAid Student Form', appUrl: 'https://sfsu.studentforms.com/account/registerstudent', iconPath: '/appIcons/finaid-student-form.svg' },
+  { appName: 'Course Material', appUrl: 'https://shibboleth-sp.betterknow.com/shibboleth-sp/sfsu/slredirect', iconPath: '/appIcons/course-material.svg' },
+  { appName: 'ULink', appUrl: 'https://sfstateulink.org/#/', iconPath: '/appIcons/ulink.svg' },
+  { appName: 'Communication (Teams)', appUrl: 'https://teams.microsoft.com/v2/', iconPath: '/appIcons/communication-teams.svg' },
+  { appName: 'Campus Rec Portal', appUrl: 'https://member.campusrec.sfsu.edu/', iconPath: '/appIcons/campus-rec-portal.svg' },
+  { appName: 'Short Term Loan', appUrl: 'https://webapps.sfsu.edu/apps/shorttermloan/student/notEligible', iconPath: '/appIcons/short-term-loan.svg' },
+  { appName: 'MyHealth', appUrl: 'https://shs.sfsu.edu/Account/Confirm', iconPath: '/appIcons/myhealth.svg' },
+  { appName: 'File Storage', appUrl: 'https://sfsu.account.box.com/login', iconPath: '/appIcons/file-storage.svg' },
+  { appName: 'Registrar Document Upload', appUrl: 'https://gateway.sfsu.edu/s/documentupload/registraroffice', iconPath: '/appIcons/registrar-document-upload.svg' },
+  { appName: 'Web Conferencing', appUrl: 'https://app.zoom.us/wc/home?ref_from=waffle_home', iconPath: '/appIcons/web-conferencing.svg' },
+
+]
+// the rest of the apps that show up when you click More
 
 
 export const announcementList = [

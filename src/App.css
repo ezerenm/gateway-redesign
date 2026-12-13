@@ -157,10 +157,43 @@
   font-size: 11px;
   font-weight: 700;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  /* icon on top, label underneath */
+  align-items: center;
   justify-content: center;
-  padding-bottom: 6px;
+  gap: 4px;
+  padding: 6px 4px;
+  text-align: center;
+  text-decoration: none;
+  /* links get an underline by default */
   cursor: pointer;
+
+}
+
+.studentAppTile:hover {
+
+  filter: brightness(1.2);
+
+}
+
+.studentAppTileIcon {
+
+  width: 34px;
+  height: 34px;
+
+}
+
+.studentAppTileLabel {
+
+  line-height: 1.1;
+
+}
+
+.moreTileDots {
+
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
 
 }
 
