@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import { studentAppTileNames } from './data.js'
+import { studentAppTileList } from './data.js'
 // pulls the tile list in from data.js
 import MyCourses from './MyCourses.jsx'
 import Announcements from './Announcements.jsx'
@@ -34,18 +34,39 @@ function App() {
   
 
   const studentAppTileButtons = []
-  // Build one tile button for each app name using a plain for loop
+  // Build one tile for each app using a plain for loop
 
-  for (let tileIndex = 0; tileIndex < studentAppTileNames.length; tileIndex++) {
-    // taking the app name at this position in the list
+  for (let tileIndex = 0; tileIndex < studentAppTileList.length; tileIndex++) {
 
-    const currentAppName = studentAppTileNames[tileIndex]
+    const currentAppTile = studentAppTileList[tileIndex]
 
-    studentAppTileButtons.push(
-      <button className="studentAppTile" key={currentAppName}>
-        {currentAppName}
-      </button>
-    )
+    if (currentAppTile.appName === 'More') {
+
+      studentAppTileButtons.push(
+        <button className="studentAppTile" key="More">
+          <span className="moreTileDots">[...]</span>
+          <span className="studentAppTileLabel">More</span>
+        </button>
+      )
+      // More is a button because itll open the app menu instead of a website
+
+    } else {
+
+      studentAppTileButtons.push(
+        <a
+          className="studentAppTile"
+          key={currentAppTile.appName}
+          href={currentAppTile.appUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img className="studentAppTileIcon" src={currentAppTile.iconPath} alt="" />
+          <span className="studentAppTileLabel">{currentAppTile.appName}</span>
+        </a>
+      )
+      // every other tile is a link that opens its SFSU page in a new tab
+
+    }
   }
 
   const topHeaderElement = (
