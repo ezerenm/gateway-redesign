@@ -182,6 +182,7 @@ export const campusEventList = [
     eventTitle: 'Video Game Lab',
     eventDay: 'Thursday, November 5',
     eventTime: '6:00 pm - 8:30 pm',
+    imagePath: '/landingImages/video-game-lab.png',
 
   },
 
@@ -191,6 +192,7 @@ export const campusEventList = [
     eventTitle: 'S.K.A.T.E Competition',
     eventDay: 'Friday, November 6',
     eventTime: '1:00 pm - 4:00 pm',
+    imagePath: '/landingImages/skate-competition.png',
 
   },
 
@@ -280,6 +282,7 @@ export const advisingSectionList = [
   {
 
     sectionName: 'Advising',
+    iconPath: '/landingIcons/advising.svg',
     sectionLinks: ['Advising Hub', 'Bulletin', 'Academic Departments'],
 
   },
@@ -287,6 +290,7 @@ export const advisingSectionList = [
   {
 
     sectionName: 'Registration',
+    iconPath: '/landingIcons/registration.svg',
     sectionLinks: ['Class Schedule', 'Add or Drop Classes', 'Enrollment Dates'],
 
   },
@@ -294,6 +298,7 @@ export const advisingSectionList = [
   {
 
     sectionName: 'Campus Life',
+    iconPath: '/landingIcons/campus-life.svg',
     sectionLinks: ['Student Organizations', 'Events Calendar', 'Recreation & Wellness', 'Dining'],
 
   },
@@ -301,6 +306,7 @@ export const advisingSectionList = [
   {
 
     sectionName: 'Health',
+    iconPath: '/landingIcons/health.svg',
     sectionLinks: ['Student Health Center', 'Counseling Services', 'Health Insurance'],
 
   },
@@ -308,6 +314,7 @@ export const advisingSectionList = [
   {
 
     sectionName: 'Support',
+    iconPath: '/landingIcons/support.svg',
     sectionLinks: ['DPRC', 'IT Help Desk'],
 
   },
