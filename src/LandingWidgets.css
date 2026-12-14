@@ -1,0 +1,364 @@
+.chevronIcon {
+
+  width: 14px;
+  height: 14px;
+
+}
+
+.studentCenterBox {
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+
+}
+
+.studentCenterIcons {
+
+  height: 65%;
+  max-width: 90%;
+  object-fit: contain;
+
+}
+
+.happeningAtSfStateBox {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+.eventCardRow {
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 12px;
+
+}
+
+.eventCard {
+
+  flex: 1;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+  /* trims the photo corners to match the card */
+
+}
+
+.eventPhoto {
+
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+.eventTextColumn {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8px 10px;
+
+}
+
+.eventCardTitle {
+
+  color: var(--sfsuGold);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.eventDetailText {
+
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.toDoListBox {
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+.toDoHeaderRow {
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+}
+
+.toDoBadge {
+
+  background-color: #E53935;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+
+}
+
+.toDoItemsArea {
+
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+}
+
+.toDoItemCard {
+
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 8px 10px;
+
+}
+
+.toDoItemTitle {
+
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+
+}
+
+.toDoItemDetails {
+
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.toDoCollapseArrow {
+
+  display: flex;
+  justify-content: center;
+  color: var(--sfsuGold);
+
+}
+
+.advisingBox {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+.advisingTitle {
+
+  text-align: center;
+
+}
+
+.advisingSectionList {
+
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+}
+
+.advisingSectionHeader {
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  padding: 5px 8px;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+
+}
+
+.openAdvisingSectionHeader {
+
+  border-color: var(--sfsuGold);
+  /* gold outline on the open one */
+
+}
+
+.advisingSectionIcon {
+
+  width: 16px;
+  height: 16px;
+
+}
+
+.advisingLinkCount {
+
+  margin-left: auto;
+
+}
+
+.advisingLinkRow {
+
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  padding: 6px 10px;
+  margin-top: 4px;
+  color: white;
+  font-size: 11.5px;
+  font-weight: 700;
+
+}
+
+.provideFeedbackButton {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+  border: none;
+  border-radius: 6px;
+  padding: 5px 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+
+}
+
+.financesBox {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+.financesTitle {
+
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+}
+
+.dollarSignText {
+
+  font-size: 24px;
+
+}
+
+.chargesPanel {
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 8px;
+
+}
+
+.unpaidChargesLabel {
+
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0;
+
+}
+
+.chargeTableRow {
+
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  color: white;
+  font-size: 9.5px;
+  font-weight: 700;
+
+}
+
+.chargeTableHeader {
+
+  font-size: 11px;
+
+}
+
+.chargeAmountCell {
+
+  text-align: right;
+
+}
+
+.chargePagerRow {
+
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+
+}
+
+.pagerArrow {
+
+  font-size: 18px;
+
+}
+
+.pagerArrowFaded {
+
+  font-size: 18px;
+  opacity: 0.4;
+  /* faded because youre already on page 1 */
+
+}
+
+.financeButtonRow {
+
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+
+}
+
+.financeActionButton {
+
+  background-color: var(--sfsuGold);
+  color: var(--sfsuDarkPurple);
+  border: none;
+  border-radius: 2px;
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+
+}

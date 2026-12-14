@@ -7,6 +7,7 @@ import Announcements from './Announcements.jsx'
 import AnnouncementsPage from './AnnouncementsPage.jsx'
 import AnnouncementDetailPage from './AnnouncementDetailPage.jsx'
 import MoreAppsOverlay from './MoreAppsOverlay.jsx'
+import { StudentCenterWidget, HappeningWidget, ToDoListWidget, AdvisingWidget, FinancesWidget } from './LandingWidgets.jsx'
 
 function App() {
 
@@ -97,7 +98,7 @@ function App() {
         <p className="universityNameText">San Francisco State University</p>
         <h1 className="gatewayTitleText">Gateway</h1>
       </div>
-      <div className="profileCircleButton"></div>
+      <img className="profileCircleButton" src="/landingIcons/profile.svg" alt="Profile" />
     </header>
   )
   // the header looks the same on every page
@@ -154,13 +155,9 @@ function App() {
 
           {/* Row 1: Student Center, Announcements, What's happening */}
           <div className="topWidgetRow">
-            <section className="widgetBox studentCenterBox">
-              <h2 className="studentCenterLabel">Student Center</h2>
-            </section>
+            <StudentCenterWidget />
               <Announcements onWidgetClick={goToCurrentAnnouncements} onArchiveLinkClick={goToArchivedAnnouncements} />
-            <section className="widgetBox happeningAtSfStateBox">
-              <h2 className="widgetTitle">What's happening at SF State</h2>
-            </section>
+            <HappeningWidget />
           </div>
 
           {/* Row 2: the 13 app tiles we built with the for loop above */}
@@ -170,10 +167,7 @@ function App() {
 
           {/* Row 3: Advising panel on the left and My Courses takes up the rest */}
           <div className="bottomWidgetRow">
-            <section className="widgetBox advisingBox">
-              <h2 className="widgetTitle">Advising & Resources</h2>
-            </section>
-
+            <AdvisingWidget />
             <MyCourses />
 
           </div>
@@ -182,12 +176,8 @@ function App() {
 
         {/* RIGHT: To Do List on top, Finances on the bottom */}
         <aside className="rightSidebarColumn">
-          <section className="widgetBox toDoListBox">
-            <h2 className="widgetTitle">To Do List</h2>
-          </section>
-          <section className="widgetBox financesBox">
-            <h2 className="widgetTitle">Finances</h2>
-          </section>
+          <ToDoListWidget />
+          <FinancesWidget />
         </aside>
 
       </div>
